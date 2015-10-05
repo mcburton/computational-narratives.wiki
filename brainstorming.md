@@ -3,6 +3,7 @@
 
 
 *in progress*
+
 1. Based on my knowledge today, what I think the grant application would look like
 2. Coping test article thoughts
 3. Intermediate article in-between the present work on the notebook & the grant application, something other than coping tests. something other than coping tests. Specifically, further steps for making Notebooks of more useful humanities scholars (in teaching perhaps?)
